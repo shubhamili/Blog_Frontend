@@ -1,5 +1,5 @@
 import {
-    createContext,
+    createContext, useCallback,
     useState,
     type ReactNode,
 } from "react";
@@ -21,7 +21,7 @@ export const BlogProvider = ({ children }: { children: ReactNode }) => {
     const [blogs, setBlogs] = useState<postModel[]>([]);
     const [loading, setLoading] = useState<boolean>(false);
 
-    const fetchBlogs = async () => {
+    const fetchBlogs = useCallback(async () => {
         setLoading(true);
         try {
             const res = await getAllBlogs(1, 100); // or (currentPage, pageSize)
@@ -29,9 +29,7 @@ export const BlogProvider = ({ children }: { children: ReactNode }) => {
         } finally {
             setLoading(false);
         }
-    };
-
-    // console.log(blogs);
+    }, []);
 
     return (
         <BlogContext.Provider

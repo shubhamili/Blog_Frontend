@@ -47,6 +47,7 @@ export default function GoogleAuth() {
 
 
     useEffect(() => {
+        const start = () => {
         window.google.accounts.id.initialize({
             client_id: import.meta.env.VITE_GOOGLE_CLIENT_ID,
             callback: handleGoogleResponse
@@ -55,8 +56,13 @@ export default function GoogleAuth() {
 
         window.google.accounts.id.renderButton(
             document.getElementById('googleLoginBtn'), // FIXED
-            { theme: 'filled_blue', size: 'large' }
+            { theme: 'outline', size: 'large' }
         );
+        };
+        const script = document.getElementById("google-client");
+        if (window.google?.accounts) start();
+        else script?.addEventListener("load", start);
+        return () => script?.removeEventListener("load", start);
     }, []);
 
     return (

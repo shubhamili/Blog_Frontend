@@ -1,1 +1,76 @@
 @import "tailwindcss";
+@theme {
+  --color-gray-50: #f8f8f3;
+  --color-gray-100: #eff1eb;
+  --color-gray-200: #dce2db;
+  --color-gray-500: #64716c;
+  --color-gray-600: #50605a;
+  --color-gray-800: #193831;
+  --color-gray-900: #102f29;
+  --color-indigo-500: #176550;
+  --color-indigo-600: #114b3d;
+  --color-emerald-600: #176550;
+  --color-emerald-700: #114b3d;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  body { background: #f8f8f3; color: #142f29; font-family: "Segoe UI", sans-serif; }
+  button:enabled { cursor: pointer; }
+  h1, h2 { font-family: var(--font-serif); letter-spacing: -.035em; }
+  textarea { line-height: 1.7; }
+}
+.brand {
+  display:inline-flex;
+  align-items:center;
+  gap: .45rem;
+  font: bold 2rem/1 var(--font-serif);
+  letter-spacing:-.055em;
+}
+.brand svg { color:#b94e2d; }
+.auth {
+  min-height:100svh;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  background:#fffdf8;
+}
+.cover {
+  padding: clamp(2rem, 5vw, 6rem);
+  background:#f7e9cd url('/valley.svg') bottom center / 100% auto no-repeat;
+  display:flex;
+  flex-direction:column;
+  gap:clamp(3rem, 9vh, 8rem);
+}
+.cover p {
+  font:clamp(3rem,5.5vw,7rem)/1 var(--font-serif);
+  letter-spacing:-.055em;
+}
+.cover em {color:#ac4427}
+.account {display:grid;place-items:center;padding:3rem 6%}
+.account > div {width:min(100%, 24rem);min-width:0}
+.account h1, .masthead h1 {font-size:clamp(2.25rem,3.6vw,3.1rem);line-height:1.1}
+.account h1 + p {margin:.75rem 0 2rem;color:#596962}
+.account label {display:block;font-size:.875rem;font-weight:600;margin-bottom:.45rem}
+.account input {background:white;height:3rem;font-size:1rem;border-color:#ced6ce}
+.account button[type=submit] {height:3rem;font-size:1rem;margin-top:.5rem}
+.account a {font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#googleLoginBtn:not(:empty) {display:flex;justify-content:center;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid #dedfd7}
+.masthead {
+  margin:2rem 0;
+  padding:clamp(1.5rem,4vw,4rem);
+  border-radius:1.25rem;
+  background:linear-gradient(90deg,#f7e9cd 36%,transparent 77%),url('/valley.svg') right 45% / 63% auto no-repeat;
+}
+main .bg-white.shadow-md {border:1px solid #dce2db;border-radius:1.25rem;box-shadow:0 8px 32px #17342908}
+@media (min-width:801px) {
+  .cover {min-height: max(42rem, 49vw);background-size:100% min(40vw,65%);}
+}
+@media (max-width:800px) {
+  .auth {grid-template-columns:100%;grid-template-rows:auto 1fr}
+  .cover {padding:1.5rem;min-height:clamp(8rem,30vw,13rem);background-position:center 42%}
+  .cover p {display:none}
+  .brand {font-size:1.7rem}
+  .account {align-items:start;padding:2.5rem 6%}
+  .masthead h1 {max-width:5em;font-size:2rem}
+  .masthead {background-size:auto, auto 150%;background-position:center,right 40%;margin:1rem 0}
+}

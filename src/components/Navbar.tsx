@@ -1,3 +1,4 @@
+import Brand from "./Brand";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../hooks/useAuth";
 import { toast } from "react-toastify";
@@ -51,29 +52,10 @@ const Navbar: React.FC = () => {
 
   return (
     <nav className="sticky top-0 z-50 w-full border-b border-gray-200/70 bg-white/80 px-4 py-3 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between">
+      <div className="mx-auto flex max-w-5xl items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2.5" aria-label="Blogify home">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 64 64"
-            className="h-9 w-9"
-            aria-hidden="true"
-          >
-            <rect width="64" height="64" rx="16" fill="#059669" />
-            <path
-              d="M24 16 V48 M24 16 H34 a8 8 0 0 1 0 16 H24 M34 32 a8 8 0 0 1 0 16 H24"
-              fill="none"
-              stroke="#ffffff"
-              strokeWidth="6"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <circle cx="47" cy="17" r="3.5" fill="#A7F3D0" />
-          </svg>
-          <span className="text-2xl font-extrabold tracking-tight text-emerald-600">
-            Blogify
-          </span>
+          <Brand />
         </Link>
 
         {/* Navigation Items */}
@@ -105,7 +87,7 @@ const Navbar: React.FC = () => {
                 </button>
 
                 {notificationsOpen && (
-                  <div className="absolute right-0 z-50 mt-3 w-80 overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-xl">
+                  <div className="absolute -right-14 sm:right-0 z-50 mt-3 w-80 max-w-[90vw] overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-xl">
                     <div className="flex items-center justify-between border-b border-gray-100 px-4 py-3">
                       <h3 className="font-semibold text-gray-900">Notifications</h3>
                       {!loading && notifications.length > 0 && (

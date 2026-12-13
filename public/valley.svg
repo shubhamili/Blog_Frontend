@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7e9cd"/><stop offset=".56" stop-color="#ffc593"/></linearGradient>
+ <filter id="paper"><feTurbulence baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/></filter>
+ <path id="fir" d="M0 0l-9 34 5-2-11 25 7-3-13 27 11-4-15 29 23-5v14h4v-14l23 5-15-29 11 4L8 54l7 3L4 32l5 2Z"/>
+ <path id="bird" d="M0 0q12 0 17 9Q22-1 35-3 21 3 17 14 11 4 0 0"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h800v640H0z"/>
+<circle cx="511" cy="216" r="108" fill="#ef693e"/>
+<path fill="#fff0cf" d="M320 187h185l-89-5-26-5-30 6zm220-37h220l-140-9zm-440 77h205l-116-8z"/>
+<g fill="#203932"><use href="#bird" transform="translate(260 110) rotate(-12)"/><use href="#bird" transform="translate(310 80) scale(.68)"/><use href="#bird" transform="translate(357 113) scale(.45)"/></g>
+<path fill="#df9164" d="M0 270L180 162l84 65 43-12 122 60 65-31 42 8 125-59 139 45v210H0"/>
+<path fill="#b56346" d="M800 109L674 230l-57 12-98 55-165 39 446 60"/>
+<path fill="#859078" d="M0 150l112 104 88 20 60 31 86 6 115 48H0"/>
+<path fill="#48675b" d="M800 199q-90 102-165 99t-229 76h394"/>
+<path fill="#eeb579" d="M0 361h800v279H0z"/>
+<path fill="#ffe9ad" d="M405 367h198l-100 7 69 6-128 4 115 7-85 7 89 4-147 7 139 7-114 9 169 9-220 4 119-10-137-10 112-14-78-12 75-13z"/>
+<path fill="#264e45" d="M0 247Q92 311 223 332L395 371H0m800-69L570 392h230"/>
+<g fill="#153933">
+<use href="#fir" transform="translate(0 340) scale(1.18)"/>
+<use href="#fir" transform="translate(20 306) scale(1.46)"/>
+<use href="#fir" transform="translate(40 356) scale(0.98)"/>
+<use href="#fir" transform="translate(60 397) scale(0.59)"/>
+<use href="#fir" transform="translate(80 367) scale(0.83)"/>
+<use href="#fir" transform="translate(100 347) scale(0.99)"/>
+<use href="#fir" transform="translate(120 381) scale(0.64)"/>
+<use href="#fir" transform="translate(140 406) scale(0.40)"/>
+<use href="#fir" transform="translate(160 387) scale(0.54)"/>
+<use href="#fir" transform="translate(180 376) scale(0.61)"/>
+<use href="#fir" transform="translate(200 397) scale(0.39)"/>
+<use href="#fir" transform="translate(220 410) scale(0.25)"/>
+<use href="#fir" transform="translate(240 399) scale(0.32)"/>
+<use href="#fir" transform="translate(260 395) scale(0.33)"/>
+<use href="#fir" transform="translate(280 405) scale(0.22)"/>
+<use href="#fir" transform="translate(300 409) scale(0.15)"/>
+<use href="#fir" transform="translate(320 404) scale(0.17)"/>
+<use href="#fir" transform="translate(340 402) scale(0.16)"/>
+<use href="#fir" transform="translate(360 404) scale(0.11)"/>
+<use href="#fir" transform="translate(380 404) scale(0.09)"/>
+<use href="#fir" transform="translate(400 401) scale(0.09)"/>
+<use href="#fir" transform="translate(420 399) scale(0.08)"/>
+<use href="#fir" transform="translate(440 396) scale(0.08)"/>
+<use href="#fir" transform="translate(460 399) scale(0.08)"/>
+<use href="#fir" transform="translate(480 401) scale(0.09)"/>
+<use href="#fir" transform="translate(500 402) scale(0.11)"/>
+<use href="#fir" transform="translate(520 405) scale(0.11)"/>
+<use href="#fir" transform="translate(540 407) scale(0.12)"/>
+<use href="#fir" transform="translate(560 404) scale(0.17)"/>
+<use href="#fir" transform="translate(580 400) scale(0.23)"/>
+<use href="#fir" transform="translate(600 406) scale(0.20)"/>
+<use href="#fir" transform="translate(620 410) scale(0.20)"/>
+<use href="#fir" transform="translate(640 397) scale(0.34)"/>
+<use href="#fir" transform="translate(660 388) scale(0.45)"/>
+<use href="#fir" transform="translate(680 402) scale(0.35)"/>
+<use href="#fir" transform="translate(700 407) scale(0.33)"/>
+<use href="#fir" transform="translate(720 380) scale(0.60)"/>
+<use href="#fir" transform="translate(740 365) scale(0.76)"/>
+<use href="#fir" transform="translate(760 391) scale(0.55)"/>
+<use href="#fir" transform="translate(780 398) scale(0.52)"/>
+<use href="#fir" transform="translate(800 353) scale(0.96)"/>
+<use href="#fir" transform="translate(820 333) scale(1.17)"/>
+<use href="#fir" transform="translate(840 375) scale(0.81)"/>
+<path d="M0 356q115 41 222 61l205 51-119 10 226 45 266-115v232H0"/>
+</g>
+<path fill="#0c2928" d="M0 482q313 145 541 45l259-95v208H0"/>
+<g fill="#0c2928"><use href="#fir" transform="translate(731 135) scale(3.6)"/><use href="#fir" transform="translate(620 312) scale(2)"/><use href="#fir" transform="translate(57 196) scale(3.2)"/></g>
+<path filter="url(#paper)" opacity=".23" style="mix-blend-mode:multiply" d="M0 0h800v640H0z"/>
+</svg>

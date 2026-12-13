@@ -1,3 +1,4 @@
+import AuthLayout from "../layouts/AuthLayout";
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { useAuth } from "../hooks/useAuth";
@@ -34,44 +35,40 @@ const Signup: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-50 px-4 py-12">
-      <div className="max-w-md w-full bg-white rounded-lg shadow-lg p-6 sm:p-8">
-        <h2 className="text-2xl font-semibold text-gray-800 text-center mb-6 tracking-tight">
-          Sign Up
-        </h2>
+    <AuthLayout signup>
 
         {isLoading ? (
           <Spinner />
         ) : (
           <form onSubmit={handleSubmit} className="space-y-5">
             <div>
-              <input
-                type="text"
+              <label htmlFor="Username">Username</label>
+                <input id="Username" type="text"
                 name="userName"
                 required
-                placeholder="Username"
+                placeholder="Your username"
                 value={formData.userName}
                 onChange={handleChange}
                 className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 text-gray-700 text-sm transition-all duration-200"
               />
             </div>
             <div>
-              <input
-                type="email"
+              <label htmlFor="Email">Email</label>
+                <input id="Email" type="email"
                 name="email"
                 required
-                placeholder="Email"
+                placeholder="you@example.com"
                 value={formData.email}
                 onChange={handleChange}
                 className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 text-gray-700 text-sm transition-all duration-200"
               />
             </div>
             <div>
-              <input
-                type="password"
+              <label htmlFor="Password">Password</label>
+                <input id="Password" type="password"
                 name="password"
                 required
-                placeholder="Password"
+                placeholder="Your password"
                 value={formData.password}
                 onChange={handleChange}
                 className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 text-gray-700 text-sm transition-all duration-200"
@@ -82,7 +79,7 @@ const Signup: React.FC = () => {
               disabled={isLoading}
               className="w-full bg-indigo-500 text-white py-2 rounded-lg hover:bg-indigo-600 transition-all duration-200 text-sm font-medium shadow-sm hover:shadow-md disabled:bg-indigo-300 disabled:cursor-not-allowed"
             >
-              {isLoading ? "Registering..." : "Register"}
+              {isLoading ? "Registering..." : "Create account"}
             </button>
           </form>
         )}
@@ -93,9 +90,8 @@ const Signup: React.FC = () => {
             Login
           </Link>
         </p>
-      </div>
-    </div>
-  );
+      </AuthLayout>
+    );
 };
 
 export default Signup;
